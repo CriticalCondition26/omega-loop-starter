@@ -1,0 +1,20 @@
+# Keep everyone's setup, evidence, local instructions and exports outside source control.
+private/
+local/
+exports/
+**/omega-private*/
+**/omega-progress*.json
+**/omega-handoff*.md
+**/*-private.md
+**/*.local.*
+.env
+.env.*
+.mcp.json
+.claude/
+.agents/
+.codex/
+*.zip
+*.log
+.DS_Store
+__pycache__/
+node_modules/
